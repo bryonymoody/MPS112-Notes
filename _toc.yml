@@ -16,4 +16,5 @@ chapters:
   - file: lectures/Topic 11 - Differentation.ipynb
   - file: lectures/Topic 12 - Further differentiation.ipynb
   - file: lectures/Topic 13: basic_integration.ipynb
-  - file: lecures/topic 14 - Further Integration.ipynb
+  - file: lectures/topic 14 - Further Integration.ipynb
+  - file: lectures/topic 15 - advanced error calculations.ipynb
